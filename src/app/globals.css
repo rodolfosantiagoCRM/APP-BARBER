@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --background: #080808;
+  --foreground: #f5f5f7;
+  
+  --color-gold-50: #fbf7ec;
+  --color-gold-100: #f4eace;
+  --color-gold-200: #e9d5a0;
+  --color-gold-300: #dbb96c;
+  --color-gold-400: #cc9c42;
+  --color-gold-500: #d4af37; /* Main gold */
+  --color-gold-600: #b58d2a;
+  --color-gold-700: #936e22;
+  --color-gold-800: #76561f;
+  --color-gold-900: #62471e;
+  --color-gold-950: #39250e;
+
+  --color-chumbo-50: #f6f6f6;
+  --color-chumbo-100: #e7e7e8;
+  --color-chumbo-200: #c1c1c5;
+  --color-chumbo-300: #a2a2aa;
+  --color-chumbo-400: #787880;
+  --color-chumbo-500: #262626; /* Charcoal / Chumbo secondary background */
+  --color-chumbo-600: #1e1e1e; /* Deep Charcoal */
+  --color-chumbo-700: #141414; /* Darker Charcoal */
+  --color-chumbo-800: #0f0f0f; /* Near Black */
+  --color-chumbo-900: #0a0a0a; /* True dark background */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-gold-50: var(--color-gold-50);
+  --color-gold-100: var(--color-gold-100);
+  --color-gold-200: var(--color-gold-200);
+  --color-gold-300: var(--color-gold-300);
+  --color-gold-400: var(--color-gold-400);
+  --color-gold-500: var(--color-gold-500);
+  --color-gold-600: var(--color-gold-600);
+  --color-gold-700: var(--color-gold-700);
+  --color-gold-800: var(--color-gold-800);
+  --color-gold-900: var(--color-gold-900);
+  --color-gold-950: var(--color-gold-950);
+
+  --color-chumbo-50: var(--color-chumbo-50);
+  --color-chumbo-100: var(--color-chumbo-100);
+  --color-chumbo-200: var(--color-chumbo-200);
+  --color-chumbo-300: var(--color-chumbo-300);
+  --color-chumbo-400: var(--color-chumbo-400);
+  --color-chumbo-500: var(--color-chumbo-500);
+  --color-chumbo-600: var(--color-chumbo-600);
+  --color-chumbo-700: var(--color-chumbo-700);
+  --color-chumbo-800: var(--color-chumbo-800);
+  --color-chumbo-900: var(--color-chumbo-900);
+}
+
+body {
+  background-color: #080808;
+  color: #f5f5f7;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism custom classes */
+.glass-panel {
+  background: rgba(20, 20, 20, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.08);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(26, 26, 26, 0.8);
+  border-color: rgba(212, 175, 55, 0.25);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5), 0 0 15px rgba(212, 175, 55, 0.05);
+  transform: translateY(-2px);
+}
+
+/* Gold Gradient text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f4eace 0%, #d4af37 50%, #936e22 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Gold border glow button */
+.btn-gold-glow {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.btn-gold-glow:hover {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
